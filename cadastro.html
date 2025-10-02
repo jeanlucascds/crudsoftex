@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center pt-10">
+
+    <div class="w-full max-w-2xl bg-white p-8 rounded-xl shadow-md">
+        <h1 class="text-2xl font-bold text-gray-700 mb-6">Cadastro de Produto</h1>
+        <form id="form-produto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                    <label for="nome" class="block text-gray-700 text-sm font-bold mb-2">Nome do Produto:</label>
+                    <input type="text" id="nome" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <div>
+                    <label for="preco" class="block text-gray-700 text-sm font-bold mb-2">Preço:</label>
+                    <input type="number" id="preco" step="0.01" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <div>
+                    <label for="categoria" class="block text-gray-700 text-sm font-bold mb-2">Categoria:</label>
+                    <input type="text" id="categoria" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                 <div>
+                    <label for="origem" class="block text-gray-700 text-sm font-bold mb-2">Origem:</label>
+                    <input type="text" id="origem" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div>
+                    <label for="lote" class="block text-gray-700 text-sm font-bold mb-2">Lote:</label>
+                    <input type="text" id="lote" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div>
+                    <label for="validade" class="block text-gray-700 text-sm font-bold mb-2">Data de Validade:</label>
+                    <input type="date" id="validade" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+            </div>
+            <div class="flex items-center justify-between">
+                <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline transition duration-300">
+                    Cadastrar
+                </button>
+                <a href="lista.html" class="inline-block align-baseline font-bold text-sm text-blue-500 hover:text-blue-800">
+                    Ver Lista de Produtos
+                </a>
+            </div>
+        </form>
+    </div>
+
+    <script src="js/cadastro.js"></script>
+</body>
+</html>
